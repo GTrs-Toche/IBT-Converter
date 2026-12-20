@@ -3,6 +3,8 @@
 IBT Converter is a tool that watches your iRacing telemetry folder and converts every new `.ibt` file into MoTeC i2
 files (`.ld` + `.ldx`) as soon as iRacing has finished writing it, never while you are on track.
 
+![IBT Converter](Screenshot.png)
+
 ## Features
 
 - UTF-8 compatible (since 2027 Season 1)
