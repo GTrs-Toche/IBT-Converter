@@ -1,2 +1,38 @@
-# IBT-Converter
-Converts iRacing telemetry into MoTeC i2 files
+# IBT Converter
+
+IBT Converter is a tool that watches your iRacing telemetry folder and converts every new `.ibt` file into MoTeC i2
+files (`.ld` + `.ldx`) as soon as iRacing has finished writing it, never while you are on track.
+
+## Features
+
+- UTF-8 compatible (since 2027 Season 1)
+- In-lap, lap and out-lap times match iRacing's to the millisecond
+- Degree conversion (since 2027 Season 1)
+- Metric or Imperial units
+- iRacing time (UTC) or local time
+- Manual scan, at an interval, or off
+- Drop Zone to drag and drop `.ibt` files manually
+- Light or dark mode for the interface
+- Starts with Windows and minimized in the tray
+
+## Notes
+
+- Only tested on road tracks (not tested on ovals).
+- IBT Converter creates its settings file in `%APPDATA%\IBT Converter\IBT_Converter_Settings.json`.
+- IBT Converter **never deletes, moves or replaces** your telemetry files.
+- iRacing's 2027 Season 1 build writes its session data in UTF-8. IBT Converter reads both the new and the older
+  files; you do not need to change `irsdkUTF8SessionString` in iRacing's `app.ini`.
+- This project is highly inspired by Patrick Moore's [Mu](https://github.com/patrickmoore/Mu), which is no longer
+  developed.
+
+## Requirements
+
+- Windows 10 (version 1903 or later) or Windows 11, 64-bit
+
+## Terms of use
+
+IBT Converter is free for personal use. You may not sell, redistribute or modify it. It is provided as is, without
+warranty of any kind. Use it at your own risk.
+
+IBT Converter is a personal project, not affiliated with or endorsed by iRacing.com Motorsport Simulations or
+MoTeC Pty Ltd. iRacing and MoTeC are trademarks of their respective owners.
