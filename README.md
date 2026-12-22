@@ -10,7 +10,10 @@ files (`.ld` + `.ldx`) as soon as iRacing has finished writing it.
 - Converts to MoTeC, CSV or both
 - UTF-8 compatible (since iRacing 2027 Season 1)
 - Degree conversion (since iRacing 2027 Season 1)
-- Out Lap, Lap and In Lap times match iRacing's to the millisecond
+- Lap and In Lap times (32-bit float) are rounded to the millisecond for MoTeC (not truncated)
+- Out Lap time is calculated from the telemetry (as iRacing does not record an official time for it)
+- Keeps iRacing's original sample rates in MoTeC (60 Hz, and 360 Hz for the steering wheel torque), with no interpolation
+- Preserves the original order of iRacing's car setup data
 - Metric or Imperial units
 - iRacing time (UTC) or local time
 - Manual scan, at an interval, or off
