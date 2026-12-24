@@ -5,6 +5,10 @@ files (`.ld` + `.ldx`) as soon as iRacing has finished writing it.
 
 ![IBT Converter](Screenshot.png)
 
+## Download
+
+Download the latest release [here](https://github.com/GTrs-Toche/IBT-Converter/releases/latest) (Windows 64-bit, no installation needed).
+
 ## Features
 
 - Converts to MoTeC, CSV or both
