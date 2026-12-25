@@ -16,7 +16,7 @@ Download the latest release [here](https://github.com/GTrs-Toche/IBT-Converter/r
 - Degree conversion (since iRacing 2027 Season 1)
 - Lap and In Lap times (32-bit float) are rounded to the millisecond for MoTeC (not truncated)
 - Out Lap time is calculated from the telemetry (as iRacing does not record an official time for it)
-- Keeps iRacing's original sample rates in MoTeC (60 Hz, and 360 Hz for the steering wheel torque), with no interpolation
+- Keeps iRacing's original sample rates in MoTeC (60 Hz and 360 Hz)
 - Preserves the original order of iRacing's car setup data
 - Metric or Imperial units
 - iRacing time (UTC) or local time
