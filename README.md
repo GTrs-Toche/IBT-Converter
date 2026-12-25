@@ -21,6 +21,7 @@ Download the latest release [here](https://github.com/GTrs-Toche/IBT-Converter/r
 - Metric or Imperial units
 - iRacing time (UTC) or local time
 - Manual scan, at an interval, or off
+- Auto Enable Telemetry
 - Drop Zone to drag and drop `.ibt` files manually
 - Light or dark mode for the interface
 - Starts with Windows and minimized in the tray
