@@ -50,5 +50,6 @@ Download the latest release [here](https://github.com/GTrs-Toche/IBT-Converter/r
 IBT Converter is free for personal use. You may not sell, redistribute or modify it. It is provided as is, without
 warranty of any kind. Use it at your own risk.
 
+
 IBT Converter is a personal project, not affiliated with or endorsed by iRacing.com Motorsport Simulations or
 MoTeC Pty Ltd. iRacing and MoTeC are trademarks of their respective owners.
